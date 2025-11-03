@@ -13,6 +13,7 @@ func generatePasswordFile(length string, fileName string) {
 	n, err := strconv.Atoi(length)
 	if err != nil {
 		fmt.Printf("Ошибка: %s", err)
+		return
 	}
 	amount := int(math.Pow(10, float64(n)))
 
