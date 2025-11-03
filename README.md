@@ -1,2 +1,2 @@
-Pretty useless list generator
-My first project in go
+<h1>Pretty useless list generator</h1>
+<br>My first project in go
